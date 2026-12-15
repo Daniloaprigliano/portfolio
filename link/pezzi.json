@@ -2,6 +2,13 @@
   "_come_si_usa": "Un pezzo nuovo: una voce in più, in qualunque punto dell'elenco. Data nel formato AAAA-MM-GG. 'evidenza': true lo fissa in cima; i pezzi fissati non si ripetono fra gli ultimi. 'genere' è facoltativo (racconto, intervista...). Il titolo va senza virgolette esterne. Poi: python3 link/componi.py",
   "pezzi": [
     {
+      "titolo": "Con chi si gioca a calcetto",
+      "testata": "Il punto cieco",
+      "data": "2026-12-15",
+      "url": "https://www.ilpuntocieco.it/p/con-chi-si-gioca-a-calcetto",
+      "evidenza": true
+    },
+    {
       "titolo": "Nessuno dice «emergenza boomer»: come la «Gen Z» è diventata una categoria penale",
       "testata": "Gli Stati Generali",
       "data": "2026-10-24",
