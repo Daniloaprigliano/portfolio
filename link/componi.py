@@ -25,7 +25,7 @@ MESI_IT = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio
            "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 MESI_EN = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
-GENERI_EN = {"racconto": "short story", "intervista": "interview", "recensione": "review"}
+GENERI_EN = {"videointervista per Radio Lombardia": "video interview for Radio Lombardia", "racconto": "short story", "intervista": "interview", "recensione": "review"}
 
 PUNTINA = ('<svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true">'
            '<path d="M2 1h10M4 1v6L1.5 10h11L10 7V1M7 10v7" fill="none" stroke="currentColor" '
