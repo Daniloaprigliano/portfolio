@@ -48,6 +48,8 @@ ICONE = [
      '<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.6 3.4 2.4 5.5 2.4s4-.8 5.5-2.4V11M21.5 9v5"/>'),
 ]
 
+CANALE = "https://www.youtube.com/@DaniloAprigliano"
+
 TESTI = {
     "it": {
         "lang": "it", "pre": "../", "radice": "../",
@@ -62,6 +64,8 @@ TESTI = {
         "ultimi": ("Gli ultimi pezzi", "dovunque escano"),
         "tutti": "Tutti gli articoli, dal 2012 →",
         "tutti_url": "../articoli/",
+        "video": ("Video", "su YouTube"),
+        "canale": ("Video di storia", "Il socialismo municipale a Milano, in breve e nell’intervista a Radio Lombardia; una lezione sull’opera lirica."),
         "sito": ("Il sito", "le pagine"),
         "nuovo": "nuovo",
         "pagine": [
@@ -91,6 +95,8 @@ TESTI = {
         "ultimi": ("Latest pieces", "wherever they appear"),
         "tutti": "All articles since 2012, in Italian →",
         "tutti_url": "../../articoli/",
+        "video": ("Video", "on YouTube, in Italian"),
+        "canale": ("History videos", "Municipal socialism in Milan, in short and in the Radio Lombardia interview; a lesson on opera."),
         "sito": ("The site", "the pages"),
         "nuovo": "new",
         "pagine": [
@@ -177,9 +183,11 @@ def componi(lingua, pezzi):
     righe.append(rubrica(t["ultimi"]))
     righe += [voce(i, titolo(p), descrizione(p, lingua, t), e(p["url"])) for i, p in enumerate(ultimi, 1)]
     righe.append(f'<a class="pl-tutti" href="{t["tutti_url"]}">{t["tutti"]}</a>')
+    righe.append(rubrica(t["video"]))
+    righe.append(voce(len(ultimi) + 1, e(t["canale"][0]), e(t["canale"][1]), CANALE))
     righe.append(rubrica(t["sito"]))
     righe += [voce(i, e(nome), e(des), t["radice"] + url)
-              for i, (url, nome, des) in enumerate(t["pagine"], len(ultimi) + 1)]
+              for i, (url, nome, des) in enumerate(t["pagine"], len(ultimi) + 2)]
     corpo = "\n  ".join(righe)
 
     alt_it = "https://daniloaprigliano.it/link/"
