@@ -31,6 +31,8 @@ PUNTINA = ('<svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true">'
            '<path d="M2 1h10M4 1v6L1.5 10h11L10 7V1M7 10v7" fill="none" stroke="currentColor" '
            'stroke-width="1.4" stroke-linejoin="round"/></svg>')
 
+CANALE = "https://www.youtube.com/@DaniloAprigliano"
+
 ICONE = [
     ("mailto:danilo@daniloaprigliano.it", "Mail", "Mail",
      '<rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6.5 12 13l8.5-6.5"/>'),
@@ -42,13 +44,17 @@ ICONE = [
     ("https://www.instagram.com/daniloaprigliano/", "Instagram", "Instagram",
      '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>'
      '<circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/>'),
+    ("https://www.tiktok.com/@daniloaprigliano", "TikTok", "TikTok",
+     '<path d="M13.5 3.5v11.7a3.8 3.8 0 1 1-3.8-3.8M13.5 3.5c.3 2.8 2.2 4.7 5 5" stroke-linecap="round"/>'),
+    (CANALE, "YouTube", "YouTube",
+     '<rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l5-2.8z"/>'),
     ("https://x.com/DaniloApriglian", "X", "X",
      '<path d="M4.5 4h4.2l10.8 16h-4.2z"/><path d="M19.2 4l-6.1 7M10.9 13 4.8 20" stroke-linecap="round"/>'),
+    ("https://bsky.app/profile/daniloaprigliano.bsky.social", "Bluesky", "Bluesky",
+     '<path d="M12 11.2C10.8 8.6 7.6 5.2 5 4.2c-1.6-.6-2 .3-2 1.6 0 1 .5 4.7.9 5.7.7 2 2.6 2.6 4.7 2.3-3.2.5-4.3 2.2-2.5 4 2.9 2.9 5-.3 5.9-2.7.9 2.4 3 5.6 5.9 2.7 1.8-1.8.7-3.5-2.5-4 2.1.3 4-.3 4.7-2.3.4-1 .9-4.7.9-5.7 0-1.3-.4-2.2-2-1.6-2.6 1-5.8 4.4-7 7z"/>'),
     ("https://unisi.academia.edu/DaniloAprigliano", "Academia.edu", "Academia.edu",
      '<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.6 3.4 2.4 5.5 2.4s4-.8 5.5-2.4V11M21.5 9v5"/>'),
 ]
-
-CANALE = "https://www.youtube.com/@DaniloAprigliano"
 
 TESTI = {
     "it": {
