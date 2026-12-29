@@ -1,6 +1,13 @@
 {
   "_come_si_usa": "Un pezzo nuovo: una voce in più, in qualunque punto dell'elenco. Data nel formato AAAA-MM-GG. 'evidenza': true lo fissa in cima; i pezzi fissati non si ripetono fra gli ultimi. 'genere' è facoltativo (racconto, intervista...). Il titolo va senza virgolette esterne. Poi: python3 link/componi.py",
   "pezzi": [
+  {
+   "titolo": "La mucca del sindaco",
+   "testata": "Il punto cieco",
+   "data": "2026-12-29",
+   "url": "https://www.ilpuntocieco.it/p/la-mucca-del-sindaco",
+   "evidenza": true
+  },
     {
       "titolo": "Il socialismo municipale, da Caldara alla Milano di oggi",
       "testata": "Pane al pane",
